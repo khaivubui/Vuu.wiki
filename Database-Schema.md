@@ -20,3 +20,17 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
 |room_id|integer|not null, indexed|
+
+# `channels`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|channelname|string|not null, indexed, unique|
+|displayname|string||
+
+# `channel_memberships`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|channel_id|integer|not null, indexed|
