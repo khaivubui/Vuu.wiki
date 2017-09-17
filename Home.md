@@ -1,4 +1,4 @@
-# Vuu
+# Vuu Proposal
 Slack clone
 ---
 * MVP List
