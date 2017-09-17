@@ -22,3 +22,6 @@
 * DELETE `/api/channels/:id` delete a channel
 ***
 # Front End
+* `/` A list of all rooms and channels
+* `/rooms/:id` Viewing a specific room (message history and input field)
+* `/channels/:id` Viewing a specific channel (message history and input field)
