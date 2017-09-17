@@ -7,3 +7,9 @@
 |img_url|string||
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
+
+# `rooms`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|displayname|string||
