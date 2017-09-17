@@ -1,6 +1,6 @@
 # `users`
-has_many :rooms through: :room_memberships
-has_many :channels through: :channel_memberships
+* has_many :rooms through: :room_memberships
+* has_many :channels through: :channel_memberships
 
 | column name | data type | details |
 |-|-|-|
@@ -14,8 +14,8 @@ has_many :channels through: :channel_memberships
 |updated_at|datetime|not null|
 
 # `rooms`
-has_many :members through: :room_memberships
-has_many :room_messages
+* has_many :members through: :room_memberships
+* has_many :room_messages
 
 | column name | data type | details |
 |-|-|-|
@@ -34,8 +34,8 @@ has_many :room_messages
 |updated_at|datetime|not null|
 
 # `channels`
-has_many :members through: :channel_memberships
-has_many :channel_messages
+* has_many :members through: :channel_memberships
+* has_many :channel_messages
 
 | column name | data type | details |
 |-|-|-|
@@ -55,7 +55,7 @@ has_many :channel_messages
 |updated_at|datetime|not null|
 
 # `room_messages`
-belongs_to :room
+* belongs_to :room
 
 | column name | data type | details |
 |-|-|-|
@@ -67,7 +67,7 @@ belongs_to :room
 |updated_at|datetime|not null|
 
 # `channel_messages`
-belongs_to :channel
+* belongs_to :channel
 
 | column name | data type | details |
 |-|-|-|
