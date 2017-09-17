@@ -1,5 +1,10 @@
 ### For `/messages` only. Auth actions are all static pages
 * Root
   * App
-    * SideBarContainer
-    * 
+    * SidePannel
+      * CurrentUserContainer
+      * ChannelsContainer
+      * RoomsContainer
+    * MainArea
+      * MessageFeedContainer
+      * MessageFormContainer
