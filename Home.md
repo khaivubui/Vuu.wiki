@@ -5,5 +5,5 @@ Slack clone
 * Database Schema
 * Routes
 * Sample State
-* [Component Hierarchy](khaivubui/Vuu/wiki/Component-Hierarchy)
+* [Component Hierarchy](wiki/Component-Hierarchy)
 * Wireframes
