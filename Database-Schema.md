@@ -13,3 +13,10 @@
 |-|-|-|
 |id|integer|not null, primary key|
 |displayname|string||
+
+# `room_memberships`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|room_id|integer|not null, indexed|
