@@ -34,3 +34,19 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
 |channel_id|integer|not null, indexed|
+
+# `room_messages`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|room_id|integer|not null, indexed|
+|body|string|not null|
+
+# `channel_messages`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|channel_id|integer|not null, indexed|
+|body|string|not null|
