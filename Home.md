@@ -5,5 +5,5 @@ Slack clone
 * Database Schema
 * Routes
 * Sample State
-* Component Hierarchy
+* [Component Hierarchy](/Component-Hierarchy)
 * Wireframes
