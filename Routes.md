@@ -17,5 +17,8 @@
 ### Channels
 * GET `/api/channels` get all channels that `current_user` belongs to. A channel is different in that only an admin can add people, and admin can remove people. A channel needs a `channelname`
 * GET `/api/channels/:channel_id` get information about a specific channel.
+* POST `/api/channels/` create a new channel
+* PATCH `/api/channels/:id` update a channel (can be used to add user or remove user)
+* DELETE `/api/channels/:id` delete a channel
 ***
 # Front End
