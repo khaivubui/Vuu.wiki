@@ -1,7 +1,6 @@
 # Vuu
 Slack clone
 ---
-Welcome to Vuu wiki.
 * MVP List
 * Database Schema
 * Routes
