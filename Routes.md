@@ -25,7 +25,7 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 * `/` Landing page
   * If `window.currentUser`, render only has the side panel with 2 lists, one of the `channels` and one of the `rooms`
   * If `!window.currentUser`, render 2 buttons to Sign Up or Log In
-* `/signup` Sign Up form
-* `/login` Log In form
-* `/channels/:id` Viewing a specific channel (message history and input field)
-* `/rooms/:id` Viewing a specific room (message history and input field)
+* `/signup` Sign Up form (`AuthRoute`)
+* `/login` Log In form (`AuthRoute`)
+* `/channels/:id` Viewing a specific channel (message history and input field) (`Protected Route`)
+* `/rooms/:id` Viewing a specific room (message history and input field) (`Protected Route`)
