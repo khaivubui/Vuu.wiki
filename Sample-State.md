@@ -58,11 +58,12 @@ Channels and rooms need to have messages array
         img_url: 'default_user_pfp.svg'
       }
     },
-    channelMessages: {
+    messages: {
       567: {
         id: 567,
         userId: 1,
-        channelId: 2,
+        contextType: 'channel,
+        contextId: 2,
         body: 'Welcome to the Night\'s Watch',
         createdAt: '2017-01-01 12:10:05.123',
         updatedAt: '2017-01-01 12:10:05.123'
@@ -70,17 +71,17 @@ Channels and rooms need to have messages array
       568: {
         id: 568,
         userId: 7,
-        channelId: 2,
+        contextType: 'channel,
+        contextId: 2,
         body: 'The *&$% is the Night\s Watch?',
         createdAt: '2017-01-01 12:15:05.123',
         updatedAt: '2017-01-01 12:15:05.123'
-      }
-    },
-    roomMessages: {
+      },
       22: {
         id: 22,
         userId: 1,
-        roomId: 1,
+        contextType: 'room,
+        contextId: 1,
         body: 'Please be respectful in my channel',
         createdAt: '2017-01-01 12:22:05.123',
         updatedAt: '2017-01-01 12:22:05.123'
