@@ -1,2 +1,2 @@
 # Splash
-![Splash](blob/master/docs/(splash).svg)
+![Splash](docs/(splash).svg)
