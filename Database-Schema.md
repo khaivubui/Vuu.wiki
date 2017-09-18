@@ -1,6 +1,7 @@
 # `users`
 * `has_many :rooms through: :room_memberships`
 * `has_many :channels through: :channel_memberships`
+* `has_many :messages`
 
 | column name | data type | details |
 |-|-|-|
@@ -63,6 +64,7 @@
 |updated_at|datetime|not null|
 
 # `messages`
+* `belongs_to :user`
 * `belongs_to :context, polymorphic: true`
 
 | column name | data type | details |
