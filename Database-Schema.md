@@ -58,7 +58,7 @@
 
 # `messages`
 * belongs_to :context, polymorphic: true
-* `add_index :room_messages, [:context_id, :context_type]`
+* `add_index :messages, [:context_id, :context_type]`
 
 | column name | data type | details |
 |-|-|-|
