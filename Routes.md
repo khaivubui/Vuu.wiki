@@ -10,13 +10,13 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 * DELETE `/api/session` user sign out action. On success, log out and `render json: {}`. On failure, `render json: ['No session exists'], status: 404`
 ### Rooms
 * GET `/api/rooms` get all rooms that `current_user` belongs to. A room can be a DM (2 users room) or group chat. Rooms are different from channels in that anyone can invite people to a room, and a person cannot be forcefully removed from a room. A room doesn't need to have a room name.
-* GET `/api/rooms/:id` get information about a specific room, including all room_messages
+* GET `/api/rooms/:id` get information about a specific room, including all `messages`
 * POST `/api/rooms/` create a new room
 * PATCH `/api/rooms/:id` update a room (can be used for a user to add another user into the room, or for a user to leave a room they're in)
 * No DELETE path. Rooms are deleted if no one is in the room. This logic is checked within `Api::RoomsController#update`
 ### Channels
 * GET `/api/channels` get all channels that `current_user` belongs to. A channel is different in that only an admin can add people, and admin can remove people. A channel needs a `channelname`
-* GET `/api/channels/:id` get information about a specific channel, including all channel_messages
+* GET `/api/channels/:id` get information about a specific channel, including all `messages`
 * POST `/api/channels/` create a new channel
 * PATCH `/api/channels/:id` update a channel (can be used to add user or remove user)
 * DELETE `/api/channels/:id` delete a channel
