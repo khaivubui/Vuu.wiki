@@ -2,14 +2,14 @@
 Static welcome page
 ![Splash](https://github.com/khaivubui/Vuu/blob/master/docs/(splash).png)
 
-#Sign Up
+# Sign Up
 Static `users/new` page
 ![Sign Up](https://github.com/khaivubui/Vuu/blob/master/docs/usersnew.png)
 
-#Log in
+# Log in
 Static `session/new` page
 ![Log In](https://github.com/khaivubui/Vuu/blob/master/docs/sessionnew.png)
 
-#Messages
+# Messages
 React page
 ![messages](https://github.com/khaivubui/Vuu/blob/master/docs/messages.png)
