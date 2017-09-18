@@ -15,7 +15,7 @@
 
 # `rooms`
 * has_many :members through: :room_memberships
-* has_many :room_messages
+* has_many :messages, as: :context
 
 | column name | data type | details |
 |-|-|-|
@@ -35,7 +35,7 @@
 
 # `channels`
 * has_many :members through: :channel_memberships
-* has_many :channel_messages
+* has_many :messages, as: :context
 
 | column name | data type | details |
 |-|-|-|
@@ -55,13 +55,14 @@
 |updated_at|datetime|not null|
 
 # `messages`
-* belongs_to :room
-* `add_index :room_messages, [:user_id, :room_id], unique: true`
+* belongs_to :context, polymorphic: true
+* `add_index :room_messages, [:context_id, :context_type]`
+* `add_index :room_messages, [:context_id, :context_type, :user_id], unique: true`
 
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed, uniqueness: { scope: :room_id}|
+|user_id|integer|not null, indexed, uniqueness: { scope: :context}|
 |context_type|string|not null, indexed with context_id|
 |context_id|integer|not null, indexed with context_type|
 |body|string|not null|
