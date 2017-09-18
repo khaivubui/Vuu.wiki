@@ -65,7 +65,7 @@
 
 # `messages`
 * `belongs_to :user`
-* `belongs_to :context, polymorphic: true`
+* `belongs_to :context, polymorphic: true` [rails-doc](http://guides.rubyonrails.org/association_basics.html#polymorphic-associations)
 
 | column name | data type | details |
 |-|-|-|
