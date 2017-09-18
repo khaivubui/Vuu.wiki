@@ -25,11 +25,12 @@
 |updated_at|datetime|not null|
 
 # `room_memberships`
+* `add_index :room_memberships, [:room_id, :user_id], unique: true`
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|room_id|integer|not null, indexed|
+|user_id|integer|not null, indexed (by itself + with room_id), unique with room_id|
+|room_id|integer|not null, indexed (by itself + with user_id), unique with user_id|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -46,23 +47,23 @@
 |updated_at|datetime|not null|
 
 # `channel_memberships`
+* `add_index :channel_memberships, [:channel_id, :user_id], unique: true`
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|channel_id|integer|not null, indexed|
+|user_id|integer|not null, indexed (by itself + with channel_id), unique with channel_id|
+|channel_id|integer|not null, indexed (by itself + with user_id), unique with user_id|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 # `messages`
 * belongs_to :context, polymorphic: true
 * `add_index :room_messages, [:context_id, :context_type]`
-* `add_index :room_messages, [:context_id, :context_type, :user_id], unique: true`
 
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed, uniqueness: { scope: :context}|
+|user_id|integer|not null, indexed|
 |context_type|string|not null, indexed with context_id|
 |context_id|integer|not null, indexed with context_type|
 |body|string|not null|
