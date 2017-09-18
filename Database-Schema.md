@@ -54,26 +54,16 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-# `room_messages`
+# `messages`
 * belongs_to :room
+* `add_index :room_messages, [:user_id, :room_id], unique: true`
 
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|room_id|integer|not null, indexed|
-|body|string|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-# `channel_messages`
-* belongs_to :channel
-
-| column name | data type | details |
-|-|-|-|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|channel_id|integer|not null, indexed|
+|user_id|integer|not null, indexed, uniqueness: { scope: :room_id}|
+|context_type|string|not null, indexed with context_id|
+|context_id|integer|not null, indexed with context_type|
 |body|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
