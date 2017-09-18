@@ -1,6 +1,6 @@
 # `users`
-* has_many :rooms through: :room_memberships
-* has_many :channels through: :channel_memberships
+* `has_many :rooms through: :room_memberships`
+* `has_many :channels through: :channel_memberships`
 
 | column name | data type | details |
 |-|-|-|
@@ -14,8 +14,8 @@
 |updated_at|datetime|not null|
 
 # `rooms`
-* has_many :members through: :room_memberships
-* has_many :messages, as: :context
+* `has_many :members through: :room_memberships`
+* `has_many :messages, as: :context`
 
 | column name | data type | details |
 |-|-|-|
@@ -25,6 +25,8 @@
 |updated_at|datetime|not null|
 
 # `room_memberships`
+* `add_index :room_memberships, :room_id`
+* `add_index :room_memberships, :user_id`
 * `add_index :room_memberships, [:room_id, :user_id], unique: true`
 | column name | data type | details |
 |-|-|-|
@@ -35,8 +37,8 @@
 |updated_at|datetime|not null|
 
 # `channels`
-* has_many :members through: :channel_memberships
-* has_many :messages, as: :context
+* `has_many :members through: :channel_memberships`
+* `has_many :messages, as: :context`
 
 | column name | data type | details |
 |-|-|-|
@@ -47,6 +49,8 @@
 |updated_at|datetime|not null|
 
 # `channel_memberships`
+* `add_index :channel_memberships, :channel_id`
+* `add_index :channel_memberships, :user_id`
 * `add_index :channel_memberships, [:channel_id, :user_id], unique: true`
 | column name | data type | details |
 |-|-|-|
@@ -57,7 +61,7 @@
 |updated_at|datetime|not null|
 
 # `messages`
-* belongs_to :context, polymorphic: true
+* `belongs_to :context, polymorphic: true`
 * `add_index :messages, [:context_id, :context_type]`
 
 | column name | data type | details |
