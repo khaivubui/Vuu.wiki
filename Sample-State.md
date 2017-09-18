@@ -15,6 +15,14 @@ Channels and rooms need to have messages array
 
 ```javascript
 {
+  session: {
+    currentUser: {
+      id: 2,
+      username: 'khaivubui',
+      displayname: 'Khai Bui',
+      img_url: 'default_user_pfp.svg'
+    }
+  },
   entities: {
     channels: {
       1: {
