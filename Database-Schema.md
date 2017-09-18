@@ -28,6 +28,7 @@
 * `add_index :room_memberships, :room_id`
 * `add_index :room_memberships, :user_id`
 * `add_index :room_memberships, [:room_id, :user_id], unique: true`
+
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
@@ -52,6 +53,7 @@
 * `add_index :channel_memberships, :channel_id`
 * `add_index :channel_memberships, :user_id`
 * `add_index :channel_memberships, [:channel_id, :user_id], unique: true`
+
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
