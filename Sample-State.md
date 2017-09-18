@@ -1,3 +1,6 @@
+NOTES
+Channels and rooms need to have messages array
+
 # State Shape
 
 3 top level reducers:
