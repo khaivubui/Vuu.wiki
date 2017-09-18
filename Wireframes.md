@@ -1,2 +1,3 @@
 # Splash
-![Splash](docs/(splash).svg)
+![Splash](./docs/(splash).svg)
+<img src="./docs/(splash).svg">
