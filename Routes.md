@@ -5,7 +5,7 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 * GET `/` Where the app lives
 ## API
 ### Auth
-* POST `/api/users` Sign In action. On success, log in and `render :show`, which is simply `json.partial! 'api/users/user', user: @user`. On failure, `render json: ` with the errors and `status: 422`
+* POST `/api/users` Sign Up action. On success, log in and `render :show`, which is simply `json.partial! 'api/users/user', user: @user`. On failure, `render json: ` with the errors and `status: 422`
 * POST `/api/session` user Log In action. On sucess, log in and `render :show`, which is simply `json.partial! 'api/users/user', user: @user`. On failure, `render json: ` with the errors and `status: 422`
 * DELETE `/api/session` user sign out action. On success, log out and `render json: {}`. On failure, `render json: ['No session exists'], status: 404`
 ### Rooms
@@ -22,6 +22,8 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 * DELETE `/api/channels/:id` delete a channel
 ***
 # Front End
-* `/` A list of all rooms and channels
+* `/` Splash
+* `/login` Log In form
+* `/signup` Sign Up form
 * `/rooms/:id` Viewing a specific room (message history and input field)
 * `/channels/:id` Viewing a specific channel (message history and input field)
