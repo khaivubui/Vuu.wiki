@@ -10,6 +10,10 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 * DELETE `/session` user sign out action (to be used by React app, redirects to `/session/new`)
 * `/messages` Where the React app lives
 ## API
+### Auth
+* POST `/api/users` Sign In action. On success, log in and `render :show`, which is simply `json.partial! 'api/users/user', user: @user`. On failure, `render json: ` with the errors and `status: 422`
+* POST `/api/session` user Log In action. On sucess, log in and `render :show`, which is simply `json.partial! 'api/users/user', user: @user`. On failure, `render json: ` with the errors and `status: 422`
+* DELETE `/api/session` user sign out action. On success, log out and `render json: {}`. On failure, `render json: ['No session exists'], status: 404`
 ### Rooms
 * GET `/api/rooms` get all rooms that `current_user` belongs to. A room can be a DM (2 users room) or group chat. Rooms are different from channels in that anyone can invite people to a room, and a person cannot be forcefully removed from a room. A room doesn't need to have a room name.
 * GET `/api/rooms/:id` get information about a specific room, including all room_messages
