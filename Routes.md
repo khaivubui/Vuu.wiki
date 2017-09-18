@@ -23,7 +23,8 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 ***
 # Front End
 * `/` Splash
-* `/login` Log In form
 * `/signup` Sign Up form
-* `/rooms/:id` Viewing a specific room (message history and input field)
+* `/login` Log In form
+* `/messages` Only has the side panel with 2 lists, one of the `channels` and one of the `rooms`
 * `/channels/:id` Viewing a specific channel (message history and input field)
+* `/rooms/:id` Viewing a specific room (message history and input field)
