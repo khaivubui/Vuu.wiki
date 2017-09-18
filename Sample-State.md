@@ -3,7 +3,7 @@
 3 top level reducers:
 * `entities` has all data fetched from server
   * `entities.channels` is an object of all channels
-  * `entities.rooms` is an object of all active messages
+  * `entities.rooms` is an object of all rooms
   * `entities.users` is an object of all users that has been fetched as part of fetching channels or rooms.
   * `entities.channelMessages` is an object of all messages of all channels
   * `entities.roomMessages` is an object of all messages of all rooms
