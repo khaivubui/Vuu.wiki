@@ -8,7 +8,6 @@
 
 # Log in
 `/#/login`
-Static `session/new` page
 ![Log In](https://github.com/khaivubui/Vuu/blob/master/docs/sessionnew.png)
 
 # Messages
