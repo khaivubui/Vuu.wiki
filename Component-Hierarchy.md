@@ -3,11 +3,11 @@
     * `Route path='/'` Splash
     * `Route path='/signup'` SessionFormContainer
     * `Route path='/login'` SessionFormContainer
-    * `Route path='/messages` Messages
-      * SidePannel (`ProtectedRoute`) `/`, `/channels/:channelId`, `/rooms/:roomId` (always renders, require logged in)
+    * `Route path='/messages` Messages (`ProtectedRoute`, redirect to `/` if not logged in)
+      * SidePannel
         * CurrentUserContainer
         * ChannelsContainer
         * RoomsContainer
-      * MainAreaContainer (`ProtectedRoute`) `/`, `/channels/:channelId`, `/rooms/:roomId` (always renders, require logged in)
+      * MainAreaContainer
         * MessageFeed
         * MessageForm
