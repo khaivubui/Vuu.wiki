@@ -64,14 +64,12 @@
 
 # `messages`
 * `belongs_to :context, polymorphic: true`
-* `add_index :messages, [:context_id, :context_type]`
 
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
-|context_type|string|not null, indexed with context_id|
-|context_id|integer|not null, indexed with context_type|
+|context|references|polymorphic, indexed|
 |body|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
