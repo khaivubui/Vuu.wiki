@@ -11,5 +11,5 @@ Static `session/new` page
 ![Log In](https://github.com/khaivubui/Vuu/blob/master/docs/sessionnew.png)
 
 # Messages
-React page
+`/messages` Dynamic React page. Requires `current_user`, otherwise redirect to `root`
 ![messages](https://github.com/khaivubui/Vuu/blob/master/docs/messages.png)
