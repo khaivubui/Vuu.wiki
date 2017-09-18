@@ -1,5 +1,5 @@
 # Splash
-Static welcome page
+Static welcome page (`/`)
 ![Splash](https://github.com/khaivubui/Vuu/blob/master/docs/(splash).png)
 
 # Sign Up
