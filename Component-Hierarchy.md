@@ -1,4 +1,4 @@
-* Root
+* Root (wraps App with `Provider` and `HashRouter`)
   * App
     * `Route path='/'` Splash
     * `Route path='/signup'` SessionFormContainer
