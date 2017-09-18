@@ -30,20 +30,23 @@ Channels and rooms need to have messages array
         id: 1,
         channelname: 'app_academy',
         displayname: 'App Academy',
-        member_ids: 1, 7
+        member_ids: [1, 7],
+        message_ids: []
       },
       2: {
         id: 2,
         channelname: 'nights_watch',
         displayname: "Night's Watch",
-        member_ids: 2, 7
+        member_ids: [2, 7],
+        message_ids: [567, 568]
       }
     },
     rooms: {
       1: {
         id: 1,
         displayname: '',
-        member_ids: 1, 7
+        member_ids: [1, 7],
+        message_ids: [22]
       }
     },
     users: {
