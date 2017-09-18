@@ -8,8 +8,7 @@ Channels and rooms need to have messages array
   * `entities.channels` is an object of all channels
   * `entities.rooms` is an object of all rooms
   * `entities.users` is an object of all users that has been fetched as part of fetching channels or rooms.
-  * `entities.channelMessages` is an object of all messages of all channels
-  * `entities.roomMessages` is an object of all messages of all rooms
+  * `entities.messages` is an object of all messages of all channels and all rooms
 * `ui` has ui data
   * `ui.loading` boolean that helps with loading animation
 * `errors` is an array of whatever is being sent back from the server as errors (normally in an array)
