@@ -2,13 +2,7 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 
 # Back End
 ## General
-* GET `/` Splash Page
-* GET `/users/new` Sign up form
-* POST `/users` user creation action (also signs in and redirects to `/messages`)
-* GET `/session/new` Sign in form
-* POST `/session` user sign in action (also redirects to `/messages`)
-* DELETE `/session` user sign out action (to be used by React app, redirects to `/session/new`)
-* `/messages` Where the React app lives
+* GET `/` Where the app lives
 ## API
 ### Auth
 * POST `/api/users` Sign In action. On success, log in and `render :show`, which is simply `json.partial! 'api/users/user', user: @user`. On failure, `render json: ` with the errors and `status: 422`
