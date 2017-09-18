@@ -22,9 +22,9 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 * DELETE `/api/channels/:id` delete a channel
 ***
 # Front End
-* `/` Landing page, only logo with 2 buttons to Sign Up or Log In, redirects to `/messages` if logged in.
-* `/signup` (`AuthRoute`) Sign Up form 
-* `/login` (`AuthRoute`) Log In form 
-* `/messages` only has `SidePanelContainer`
-* `messages/channels/:id` (`ProtectedRoute`) Viewing a specific channel (message history and input field) 
-* `messages/rooms/:id` (`ProtectedRoute`) Viewing a specific room (message history and input field)
+* `/#/` Landing page, only logo with 2 buttons to Sign Up or Log In, redirects to `/messages` if logged in.
+* `/#/signup` (`AuthRoute`) Sign Up form 
+* `/#/login` (`AuthRoute`) Log In form 
+* `/#/messages` only has `SidePanelContainer`
+* `/#/messages/channels/:id` (`ProtectedRoute`) Viewing a specific channel (message history and input field) 
+* `/#/messages/rooms/:id` (`ProtectedRoute`) Viewing a specific room (message history and input field)
