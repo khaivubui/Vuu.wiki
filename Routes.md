@@ -22,9 +22,10 @@ Ensure this is entirely a SPA. Moves routes to frontend.
 * DELETE `/api/channels/:id` delete a channel
 ***
 # Front End
-* `/` Splash
+* `/` Landing page
+  * If `window.currentUser`, render only has the side panel with 2 lists, one of the `channels` and one of the `rooms`
+  * If `!window.currentUser`, render 2 buttons to Sign Up or Log In
 * `/signup` Sign Up form
 * `/login` Log In form
-* `/messages` Only has the side panel with 2 lists, one of the `channels` and one of the `rooms`
 * `/channels/:id` Viewing a specific channel (message history and input field)
 * `/rooms/:id` Viewing a specific room (message history and input field)
