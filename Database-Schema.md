@@ -25,7 +25,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-# `room_memberships`
+### `room_memberships`
 * `add_index :room_memberships, :room_id`
 * `add_index :room_memberships, :user_id`
 * `add_index :room_memberships, [:room_id, :user_id], unique: true`
@@ -50,7 +50,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-# `channel_memberships`
+### `channel_memberships`
 * `add_index :channel_memberships, :channel_id`
 * `add_index :channel_memberships, :user_id`
 * `add_index :channel_memberships, [:channel_id, :user_id], unique: true`
