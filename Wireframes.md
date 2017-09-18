@@ -1,3 +1,2 @@
 # Splash
-![Splash](./docs/(splash).svg)
-<img src="./docs/(splash).svg">
+![Splash](https://github.com/khaivubui/Vuu/blob/master/docs/(splash).svg?sanitize=true)
