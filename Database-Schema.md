@@ -77,3 +77,7 @@
 |body|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+NOTES
+make sure that you can't join a room twice
+possibly make messages polymorphic
