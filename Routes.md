@@ -1,3 +1,5 @@
+Ensure this is entirely a SPA. Moves routes to frontend.
+
 # Back End
 ## General
 * GET `/` Splash Page
