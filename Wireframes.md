@@ -1,5 +1,5 @@
 # Splash
-Static welcome page (`root`)
+Static welcome page (`/`)
 ![Splash](https://github.com/khaivubui/Vuu/blob/master/docs/(splash).png)
 
 # Sign Up
@@ -11,5 +11,5 @@ Static `session/new` page
 ![Log In](https://github.com/khaivubui/Vuu/blob/master/docs/sessionnew.png)
 
 # Messages
-`/messages` Dynamic React page. Requires `current_user`, otherwise redirect to `root`
+`/messages` Dynamic React page. Requires `current_user`, otherwise redirect to `/`
 ![messages](https://github.com/khaivubui/Vuu/blob/master/docs/messages.png)
