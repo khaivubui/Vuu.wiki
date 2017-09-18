@@ -3,7 +3,8 @@ Channels and rooms need to have messages array
 
 # State Shape
 
-3 top level reducers:
+4 top level reducers:
+* `session` has only `currentUser`, which has user data of the logged in user
 * `entities` has all data fetched from server
   * `entities.channels` is an object of all channels
   * `entities.rooms` is an object of all rooms
