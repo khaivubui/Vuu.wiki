@@ -60,6 +60,7 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed (by itself + with channel_id), unique with channel_id|
 |channel_id|integer|not null, indexed (by itself + with user_id), unique with user_id|
+|admin|boolean|not null, default: false|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
