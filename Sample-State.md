@@ -12,7 +12,7 @@ Channels and rooms need to have messages array
   * `entities.messages` is an object of all messages of all channels and all rooms
 * `ui` has ui data
   * `ui.loading` boolean that helps with loading animation
-  * `ui.channel_search_results` object of search results from a query
+  * `ui.channelSearchResults` object of search results from a query
 * `errors` is an array of whatever is being sent back from the server as errors (normally in an array)
 
 ```javascript
