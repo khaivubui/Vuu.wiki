@@ -7,5 +7,5 @@
 6. Direct Message
 7. Teams or multi-person DM
 ***
-Bonus: Search Messages
-Bonus: Notifications
+8. Bonus: Search Messages
+9. Bonus: Notifications
